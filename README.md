@@ -1,39 +1,50 @@
 # C-lculos-Cohomologia-de-Jordan
+# Cálculos del segundo grupo de cohomología de un álgebra de Jordan no conmutativa de dimensión cinco
+
 Este repositorio contiene los códigos desarrollados en Python para los cálculos computacionales realizados en el estudio del segundo grupo de cohomología de un álgebra de Jordan no conmutativa de dimensión cinco.
 
-Contenido
+Los programas permiten determinar las relaciones que deben satisfacer los coeficientes de la aplicación bilineal asociada a una extensión, mediante la imposición de las identidades que definen la estructura considerada.
 
-1. Ley flexible
+## 1. Cálculo asociado a la ley flexible
 
-Archivo: Leyflexible3.py
+**Archivo:** `Leyflexible3.py`
 
-Implementa las condiciones derivadas de la ley flexible sobre la aplicación bilineal (h:A\times A\to Fz). Construye el sistema de ecuaciones correspondiente y determina las relaciones entre sus coeficientes mediante operaciones matriciales.
+Este programa implementa las condiciones derivadas de la ley flexible. Para ello, evalúa la identidad sobre las ternas de elementos de la base del álgebra cociente y construye el sistema de ecuaciones lineales correspondiente.
 
-2. Identidad de Jordan
+Posteriormente, determina el rango de la matriz asociada, las variables libres y las relaciones entre los coeficientes de la aplicación bilineal.
 
-Archivo: identidad_jordan3.py
+**Resultados:** `Resultados_de_la_identidad_flexible_cociente.pdf`.
 
-Implementa las condiciones derivadas de la identidad de Jordan, evaluadas sobre las cuádruplas de elementos de la base del álgebra cociente. Determina las relaciones entre los coeficientes de la aplicación bilineal.
+## 2. Cálculo asociado a la identidad de Jordan
 
-Resultados
+**Archivo:** `identidad_jordan3.py`
 
-Se incluyen archivos PDF con los resultados obtenidos en cada uno de los procedimientos.
+Este programa implementa las condiciones derivadas de la identidad de Jordan. Evalúa la identidad sobre las cuádruplas de elementos de la base del álgebra cociente y obtiene el sistema de ecuaciones lineales que deben satisfacer los coeficientes de la aplicación bilineal.
 
-Herramientas utilizadas
+A partir de este sistema, calcula el rango de la matriz, las variables libres, las relaciones entre los coeficientes y la parametrización correspondiente.
 
-Python.
+**Resultados:** `Resultados_de_la_identidad_Jordan_cociente.pdf`.
 
-SymPy.
+## 3. Herramientas computacionales
 
-itertools.
+Los programas fueron desarrollados en Python y utilizan las siguientes bibliotecas:
 
-Ejecución
+- **SymPy:** para el cálculo simbólico, la construcción y reducción de matrices y la resolución de sistemas de ecuaciones lineales.
+- **itertools:** para generar las combinaciones de elementos de la base.
 
-Para ejecutar los programas es necesario tener Python instalado y disponer de la biblioteca SymPy.
+Para ejecutar los programas se requiere instalar SymPy:
 
+```bash
 pip install sympy
+```
 
-Posteriormente, se pueden ejecutar los archivos mediante:
+Posteriormente, los archivos pueden ejecutarse mediante:
 
+```bash
 python Leyflexible3.py
 python identidad_jordan3.py
+```
+
+## 4. Alcance de los cálculos
+
+Los programas documentan los procedimientos computacionales empleados para obtener las restricciones asociadas a la ley flexible y a la identidad de Jordan. Los resultados de ambos procedimientos constituyen parte del desarrollo utilizado en la determinación del espacio de cociclos y el cálculo del segundo grupo de cohomología.
